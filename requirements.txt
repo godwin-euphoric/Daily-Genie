@@ -1,0 +1,13 @@
+agno              
+python-dotenv       
+fastapi              
+python-multipart     
+uvicorn 
+googlesearch-python
+pycountry
+browserbase
+playwright
+httpx 
+groq 
+streamlit
+todoist-api-python
